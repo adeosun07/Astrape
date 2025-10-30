@@ -1,0 +1,63 @@
+.main {
+  position: relative;
+  padding: 10px;
+}
+.main > .cartIcon {
+  position: absolute;
+  top: 20px;
+  right: 1.6rem;
+  background-color: #007bff;
+  padding: 5px 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.main > .cartIcon:hover {
+  background-color: #c6d9ee;
+}
+.main .cart {
+  position: fixed;
+  top: 56px;
+  right: 1.7rem;
+  background-color: #fff;
+  height: 100vw;
+  border: 1px solid #007bff;
+  border-right: 0px;
+  border-radius: 5px 0 0 5px;
+  width: 200px;
+  padding: 5px;
+  font-size: 0.8rem;
+}
+.main .cartItem {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.main .cartItem .item {
+  display: flex;
+  justify-content: space-between;
+}
+.main .cartItem span {
+  height: fit-content;
+  text-align: center;
+  padding: 1px 3px;
+}
+.delete{
+    background-color: #f71414;
+    cursor: pointer;
+}
+.main>.logout{
+    background-color: #f71414;
+      position: absolute;
+  top: 20px;
+  right: 5rem;
+    padding: 5px 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.main >.logout:hover{
+    background-color: #c6d9ee;
+}
